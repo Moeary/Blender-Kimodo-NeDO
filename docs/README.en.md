@@ -4,6 +4,10 @@
 
 Generate or in-between motion, retarget it to a rig and bake cloth against an animated mesh. The add-on uses the Python interpreter shipped with Blender. Run the two servers together or independently. Each has its own browser UI and API documentation.
 
+![A generated walk and a synchronized close-up of the pinned cloth](bridge.gif)
+
+[Full 30 fps clip](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/bridge.mp4) · The left pane shows 30 sampled joints. The right pane follows a sphere constrained to the Chest joint and the simulated cloth. The replay uses the actual coordinates from all 60 source frames.
+
 | Service | Default root URL | Output | Ascend results |
 | --- | --- | --- | --- |
 | [Kimodo-API](https://github.com/Moeary/Kimodo-API) | `http://127.0.0.1:18682` | SOMA motion | [Benchmarks and deployment](https://huggingface.co/Moear/Kimodo-Ascend) |

@@ -4,6 +4,10 @@
 
 **[下载插件 ZIP](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/latest/download/kimodo_nedo-1.0.0.zip)** · [校验和](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/latest/download/kimodo_nedo-1.0.0.zip.sha256) · [English](docs/README.en.md) · [复现实卡联动](docs/validation.md)
 
+![胸骨带动碰撞球及布料的同步回放](docs/bridge.gif)
+
+[下载 30 fps 演示](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/bridge.mp4) · 左侧是生成动作的 30 骨简图，右侧放大了胸骨驱动的碰撞球与布片。这段回放由实际骨骼和布点坐标绘制，源动作共 60 帧。
+
 | 独立服务 | Blender 默认地址 | 作用 | 实测与部署 |
 | --- | --- | --- | --- |
 | [Kimodo-API](https://github.com/Moeary/Kimodo-API) | `http://127.0.0.1:18682` | 文本、首帧续写、首尾补间，返回 SOMA 骨架动画 | [Kimodo-Ascend](https://huggingface.co/Moear/Kimodo-Ascend) |
