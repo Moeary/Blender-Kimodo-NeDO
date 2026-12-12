@@ -4,6 +4,8 @@
 
 Generate or in-between motion, retarget it to a rig and bake cloth against an animated mesh. The add-on uses the Python interpreter shipped with Blender. Run the two servers together or independently. Each has its own browser UI and API documentation.
 
+**[Download the offline Blender scene](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/Kimodo-NeDO-demo.zip)** · [Playback and comparison guide](demo.md). Extract the ZIP and open `Kimodo-NeDO.blend` to inspect 60 frames without the extension or servers. The bundle includes the NeDO web input and an Ascend 910C reference result.
+
 ![A generated walk and a synchronized close-up of the pinned cloth](bridge.gif)
 
 [Full 30 fps clip](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/bridge.mp4) · The left pane shows 30 sampled joints. The right pane follows a sphere constrained to the Chest joint and the simulated cloth. The replay uses the actual coordinates from all 60 source frames.

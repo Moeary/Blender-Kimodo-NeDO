@@ -4,6 +4,8 @@
 
 **[下载插件 ZIP](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/latest/download/kimodo_nedo-1.0.0.zip)** · [校验和](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/latest/download/kimodo_nedo-1.0.0.zip.sha256) · [English](docs/README.en.md) · [复现实卡联动](docs/validation.md)
 
+**[下载离线 Blender 示例](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/Kimodo-NeDO-demo.zip)** · [场景说明与复算方法](docs/demo.md)。解压后直接打开 `Kimodo-NeDO.blend`，可离线查看 60 帧动作与布料。包内也有可上传至 NeDO 网页的输入和 910C 参考结果。
+
 ![胸骨带动碰撞球及布料的同步回放](docs/bridge.gif)
 
 [下载 30 fps 演示](https://github.com/Moeary/Blender-Kimodo-NeDO/releases/download/v1.0.0/bridge.mp4) · 左侧是生成动作的 30 骨简图，右侧放大了胸骨驱动的碰撞球与布片。这段回放由实际骨骼和布点坐标绘制，源动作共 60 帧。

@@ -35,4 +35,6 @@ The last three commands require, respectively, Kimodo, NeDO and both services. T
 
 The bridge checks the world-space motion of every pinned vertex at each frame against the displacement of the generated Chest joint. The collider copies position only. This measures the transfer of motion through the constraint, solver and MDD player. It does not measure the visual fit of a garment on a character or guarantee cross-device bitwise equality.
 
+The [offline scene and comparison script](demo.md) add a triangle intersection check. In the separate replay of this coarse mesh, 57 of 60 frames had intersecting triangles with the original 2 mm body contact radius despite every cloth vertex remaining outside the sphere. At 5.5 mm this count fell to zero. Only the demonstration uses the adjusted radius.
+
 The [Kimodo](https://huggingface.co/Moear/Kimodo-Ascend) and [NeDO](https://huggingface.co/Moear/NeDO-Ascend) model cards describe numerical comparisons and separate performance measurements. Prompt generation, model startup and network latency are outside the cloth solver timing.
