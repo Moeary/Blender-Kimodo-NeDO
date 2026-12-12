@@ -1,0 +1,30 @@
+name: Checks
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_call:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: "3.12"
+      - name: Transport, syntax and package verification
+        run: |
+          python -B -m unittest discover -v -s tests
+          python -B scripts/build.py
+          python -B scripts/build.py /tmp/extension-rebuild
+          cmp dist/kimodo_nedo-*.zip /tmp/extension-rebuild/kimodo_nedo-*.zip
+          cd dist && sha256sum --check *.sha256

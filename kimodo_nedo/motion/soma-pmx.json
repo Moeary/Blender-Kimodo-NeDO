@@ -1,0 +1,41 @@
+{
+  "name": "SOMA-77 to standard PMX",
+  "rotations": {
+    "Hips": "腰",
+    "Spine1": "上半身",
+    "Spine2": "上半身2",
+    "Chest": "上半身3",
+    "Neck2": "首",
+    "Head": "頭",
+    "LeftShoulder": "肩.L",
+    "LeftArm": "腕.L",
+    "LeftForeArm": "ひじ.L",
+    "LeftHand": "手首.L",
+    "LeftLeg": "足.L",
+    "LeftShin": "ひざ.L",
+    "LeftFoot": "足首.L",
+    "LeftToeBase": "つま先.L",
+    "RightShoulder": "肩.R",
+    "RightArm": "腕.R",
+    "RightForeArm": "ひじ.R",
+    "RightHand": "手首.R",
+    "RightLeg": "足.R",
+    "RightShin": "ひざ.R",
+    "RightFoot": "足首.R",
+    "RightToeBase": "つま先.R"
+  },
+  "trajectory": [
+    "グルーブ",
+    "センター"
+  ],
+  "feet": {
+    "Left": [
+      "足ＩＫ.L",
+      "つま先ＩＫ.L"
+    ],
+    "Right": [
+      "足ＩＫ.R",
+      "つま先ＩＫ.R"
+    ]
+  }
+}

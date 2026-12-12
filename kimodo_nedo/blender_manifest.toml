@@ -1,0 +1,19 @@
+schema_version = "1.0.0"
+id = "kimodo_nedo"
+version = "1.0.0"
+name = "Kimodo + NeDO"
+tagline = "Generate skeletal motion and bake cloth through independent APIs"
+maintainer = "Moeary"
+type = "add-on"
+website = "https://github.com/Moeary/Blender-Kimodo-NeDO"
+tags = ["Animation", "Physics", "Import-Export"]
+blender_version_min = "5.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+copyright = ["2026 Moeary"]
+
+[permissions]
+network = "Send pose and cloth data to configured APIs and fetch results"
+files = "Import garments and motion files and save local cloth caches"
+
+[build]
+paths_exclude_pattern = ["__pycache__/", "*.pyc", ".*"]

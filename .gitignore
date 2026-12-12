@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+.pytest_cache/
+.ruff_cache/
+.pixi/
+dist/
+*.blend*
+*.log
+*.mdd
+*.zip
+*.npz
